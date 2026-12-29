@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS studentdb;
+CREATE DATABASE IF NOT EXISTS registrydb;
+CREATE DATABASE IF NOT EXISTS coursedb;
+CREATE DATABASE IF NOT EXISTS marksdb;
+GRANT ALL PRIVILEGES ON studentdb.* TO 'iris'@'%';
+GRANT ALL PRIVILEGES ON registrydb.* TO 'iris'@'%';
+GRANT ALL PRIVILEGES ON coursedb.* TO 'iris'@'%';
+GRANT ALL PRIVILEGES ON marksdb.* TO 'iris'@'%';

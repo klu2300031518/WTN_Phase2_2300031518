@@ -1,0 +1,6 @@
+{
+ "name":"iris-browser-tests",
+ "private":true,
+ "scripts":{"test":"playwright test iris.spec.js --workers=1"},
+ "devDependencies":{"@playwright/test":"1.56.1"}
+}

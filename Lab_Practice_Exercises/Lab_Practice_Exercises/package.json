@@ -1,0 +1,15 @@
+{
+  "name": "iris-campus-labs",
+  "private": true,
+  "scripts": {
+    "start": "node Capstone-Project/run.mjs demo",
+    "mysql": "node Capstone-Project/run.mjs mysql",
+    "cloud": "node Capstone-Project/run.mjs cloud",
+    "build": "node Capstone-Project/build.mjs",
+    "test": "mvn -f Capstone-Project/backend/pom.xml test",
+    "react": "npm --prefix Capstone-Project/frontend/react run dev",
+    "angular": "npm --prefix Capstone-Project/frontend/angular start",
+    "fundamentals": "npm --prefix Capstone-Project/frontend/angular run fundamentals",
+    "node": "node Capstone-Project/frontend/node-lab/server.mjs"
+  }
+}
